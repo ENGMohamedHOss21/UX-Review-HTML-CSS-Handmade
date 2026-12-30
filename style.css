@@ -235,32 +235,7 @@ margin: 200px;
     right: 0px;
     transform: rotate(2deg);
 }
-@media (max-width:1023px) {
-    .nav-bar-icons{
-        display: none;
-    }
-    .nav-bar-subscribe{
-        display: none;
-    }
-    .nav-bar-media-icon{
-        display: block;
-    }
-    .hero-section{
-        height: auto;
-    }
- .hero-container{
-    flex-direction: column;
-    align-items: center;
- }
-.hero-container .hero-rightside-img{
-    width: 80%;
-    margin: 0 auto;
-}
-.hero-rightside-img .hero-badge{
-    font-size: 12px;
-    padding: 6px 12px;
-}
-}
+
 .articles-section{
     width: 100%;
     background-color: white;
@@ -706,11 +681,6 @@ font-weight: 700;
     transform: translate(-5px, -5px);
     box-shadow: 5px 5px black;
 }
-@media (max-width:1023px) {
-    .articles-container{
-        display: block;
-    }
-}
 .authors-section{
     width: 100%;
     margin: 50px;
@@ -962,12 +932,6 @@ font-weight: 700;
 }
 .authors-img3:hover h2{
     color:#AD46FF ;
-}
-@media(max-width:1023px){
-    .authors-container{
-        display: block;
-        height: auto;
-    }
 }
 .community-section{
     width: 100%;
@@ -1246,11 +1210,6 @@ align-items: center;
     font-size: 18px;
     font-weight: 600;
 }
-@media (max-width:1023px) {
-    .community-container{
-        display: block;
-    }
-}
 .footer-container{
     background-color: #000000;
     display: flex;
@@ -1360,14 +1319,7 @@ align-items: center;
 .footer-info3 button:active{
     transform: translate(10px, 10px);
 }
-@media(max-width:1023px){
-    .footer-container{
-        display: block;
-    }
-    .footer-foot{
-        display: block;
-    }
-}
+
 .footer-foot{
     justify-content: space-between;
     background-color: #000000;
@@ -1390,4 +1342,46 @@ align-items: center;
 }
 .footer-foot-a a:hover{
     color: #FFDF20;
+}
+@media(max-width:1023px){
+    .footer-container{
+        display: block;
+    }
+    .footer-foot{
+        display: block;
+    }
+    .nav-bar-icons{
+        display: none;
+    }
+    .nav-bar-subscribe{
+        display: none;
+    }
+    .nav-bar-media-icon{
+        display: block;
+    }
+    .hero-section{
+        height: auto !important;
+    }
+ .hero-container{
+    flex-direction: column;
+    align-items: center;
+ }
+.hero-container .hero-rightside-img{
+    width: 80%;
+    margin: 0 auto;
+}
+.hero-rightside-img .hero-badge{
+    font-size: 12px;
+    padding: 6px 12px;
+}
+   .community-container{
+        display: block;
+    }
+        .authors-container{
+        display: block;
+        height: auto;
+    }
+        .articles-container{
+        display: block;
+    }
 }
