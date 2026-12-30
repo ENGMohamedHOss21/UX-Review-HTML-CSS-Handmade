@@ -1360,7 +1360,7 @@ align-items: center;
         display: block;
     }
     .hero-section{
-        height: auto !important;
+        height: 400vh !important;
     }
  .hero-container{
     flex-direction: column;
